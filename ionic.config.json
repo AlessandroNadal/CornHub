@@ -1,0 +1,7 @@
+{
+  "name": "CornHub",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "vue-vite"
+}
